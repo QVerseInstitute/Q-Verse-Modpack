@@ -1,52 +1,50 @@
-# Q-Verse (SMP) — официальная сборка модов
+# Q-Verse
 
-Официальная Fabric-сборка для сервера **Q-Verse (SMP)**.
+> Every world tells a story. This one is yours.
 
-Данный репозиторий содержит релизы сборки модов, необходимой для подключения к серверу.
-Сборка ориентирована на ванильный геймплей с расширенными механиками и
-изменённым поведением мира.
+Q-Verse is a long-term modded Minecraft anarchy server built around player freedom, exploration, conflict, and an ever-evolving world.
+
+There are no land claims, no protected regions, and no scripted story to follow.
+
+Every structure, alliance, betrayal, and war becomes part of the world's history.
+
+
+# 📦 Official Modpack
+
+This repository contains the **official client modpack** required to join the server.
+
+To install:
+
+1. Download the latest release from the [Releases page](https://github.com/Q-VerseInstitute/Q-Verse-Modpack/releases).
+2. Extract the contents into your Minecraft mods folder.
+3. Install the required version of Fabric Loader.
+4. Launch the game and connect to the server.
+
+
+## ❗️ Important
+
+* Always use the latest available release.
+* Outdated versions may no longer be compatible.
+* Modified or incomplete installations may cause connection issues or unexpected behavior.
+
+## ❓ Support
+
+Having trouble joining?
+
+* Make sure you're using the latest modpack release.
+* Verify that Fabric Loader is installed correctly.
+* Check the latest announcements on Discord.
+
+If you discover a bug or encounter a serious issue, please open a [support ticket](https://discord.gg/GWVaEAGXRu).
+
+# 🌍 The World
+
+Q-Verse is designed to be persistent.
+
+History isn't written by administrators but by players.
+
+Build kingdoms, start wars, form alliances, explore the unknown, or disappear without leaving a trace.
 
 ---
-
-## 📌 Информация о сборке
-
-- Версия Minecraft: **1.21.9**
-- Ядро: **Fabric**
-- Версия **Fabric Loader**: 0.18.4 
-
----
-
-## 🛠 Установка
-
-1. Скачайте последнюю версию сборки во вкладке **Releases**
-2. Распакуйте содержимое архива в папку `mods` вашего Minecraft
-3. Убедитесь, что установлен Fabric Loader соответствующей версии
-4. Запустите игру и подключитесь к серверу
-
----
-
-## ⚠ Важно
-
-- Сборка может обновляться со временем
-- Старые версии могут стать несовместимыми с сервером
-- Использование изменённых или неполных сборок может привести к ошибкам
-
-Все нестандартные механики сервера документируются в Discord-сообществе сервера.
-
----
-
-## ❓ Поддержка
-
-При возникновении проблем:
-- проверьте актуальность версии сборки
-- убедитесь, что Fabric установлен корректно
-- ознакомьтесь с объявлениями сервера
-
-О серьёзных ошибках и багах сообщайте администрации сервера через тикет.
-
----
-
-Q-Verse (SMP) — это долгосрочный сервер,
-ориентированный на исследование, конфликты и развитие истории мира.
-
-[Мы в Discord](https://discord.gg/Y7wX7NfbmZ) | [Мы в Telegram](https://t.me/qverse_smp)
+## Community
+* [Discord server](https://discord.gg/GWVaEAGXRu)
